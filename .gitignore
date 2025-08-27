@@ -1,0 +1,45 @@
+# Зависимости Node
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.pnp/
+.pnp.js
+
+# Переменные окружения
+.env
+.env.local
+.env.*.local
+
+# Локальные данные
+*.sqlite
+*.sqlite3
+/db/*.sqlite3 # Если есть база данных в файле
+
+# Логи
+*.log
+logs/
+
+# Сборка и временные файлы (если используются)
+/build/
+/dist/
+/tmp/
+/temp/
+
+# Секреты
+.vscode/
+.idea/
+.DS_Store # macOS
+Thumbs.db # Windows
+
+# TypeScript (если есть компилированные JS файлы рядом с TS)
+*.js.map
+*.d.ts
+/src/**/*.js # Если у вас TypeScript и JS файлы компилируются в ту же папку
+/src/**/*.js.map
+/src/**/*.d.ts
+
+# Добавьте Web App фронтенд, если он в отдельной папке и не должен быть на Vercel (скорее всего, его надо будет деплоить отдельно)
+frontend-telegram-webapp/
+telegram-webapp/
+telegram-bot/
